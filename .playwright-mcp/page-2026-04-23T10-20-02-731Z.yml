@@ -1,0 +1,31 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Fabrico" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "Fabrico" [ref=e5]
+      - navigation [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - button "Pages" [ref=e9]:
+          - text: Pages
+          - img [ref=e10]
+        - link "About" [ref=e12] [cursor=pointer]:
+          - /url: /about-us
+        - link "Services" [ref=e13] [cursor=pointer]:
+          - /url: /services
+        - link "Articles" [ref=e14] [cursor=pointer]:
+          - /url: /blog
+        - link "Contact" [ref=e15] [cursor=pointer]:
+          - /url: /contact
+      - link "Open cart" [ref=e17] [cursor=pointer]:
+        - /url: /shop
+        - generic [ref=e18]: Cart (0)
+  - main [ref=e19]:
+    - generic [ref=e25]:
+      - generic [ref=e27]: Innovating textiles, Inspiring fashion
+      - heading "Weaving dreams into reality with every thread" [level=1] [ref=e28]
+      - link "Explore our fabrics" [ref=e30] [cursor=pointer]:
+        - /url: /services
+  - button "Open Next.js Dev Tools" [ref=e36] [cursor=pointer]:
+    - img [ref=e37]

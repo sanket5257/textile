@@ -1,0 +1,473 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - link "home" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=e10]
+      - generic [ref=e11]:
+        - navigation [ref=e12]:
+          - link "Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+          - button "Pages" [ref=e16] [cursor=pointer]:
+            - text: 
+            - generic [ref=e18]: Pages
+          - link "about" [ref=e20] [cursor=pointer]:
+            - /url: /about-us
+          - link "services" [ref=e22] [cursor=pointer]:
+            - /url: /services
+          - link "Articles" [ref=e24] [cursor=pointer]:
+            - /url: /blog
+          - link "Contact" [ref=e26] [cursor=pointer]:
+            - /url: /contact
+        - button "Open cart" [ref=e29] [cursor=pointer]:
+          - img "Icon" [ref=e30]
+          - generic [ref=e31]: Cart
+          - generic [ref=e32]: (
+          - generic [ref=e33]: "0"
+          - generic [ref=e34]: )
+        - text: 
+  - generic [ref=e35]:
+    - img "Bg Img" [ref=e37]
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - img "Icon" [ref=e43]
+          - generic [ref=e44]: Innovating textiles, Inspiring fashion
+        - heading "Weaving dreams into reality with every thread" [level=1] [ref=e46]
+        - link "Explore our fabrics" [ref=e49] [cursor=pointer]:
+          - /url: /services
+          - generic [ref=e50]: Explore our fabrics
+      - generic [ref=e52]:
+        - button "Pause video" [ref=e55] [cursor=pointer]:
+          - img "Pause video" [ref=e57]
+        - generic [ref=e58]:
+          - generic [ref=e59]: Essential services
+          - link "Icon" [ref=e60] [cursor=pointer]:
+            - /url: /services
+            - img "Icon" [ref=e61]
+  - generic [ref=e64]:
+    - generic [ref=e66]: Proud to be the textile partner of choice for industry
+    - generic [ref=e68]:
+      - generic [ref=e69]:
+        - img "Client Image" [ref=e71]
+        - img "Client Image" [ref=e73]
+        - img "Client Image" [ref=e75]
+        - img "Client Image" [ref=e77]
+        - img "Client Image" [ref=e79]
+        - img "Client Image" [ref=e81]
+        - img "Client Image" [ref=e83]
+      - generic [ref=e84]:
+        - img "Client Image" [ref=e86]
+        - img "Client Image" [ref=e88]
+        - img "Client Image" [ref=e90]
+        - img "Client Image" [ref=e92]
+        - img "Client Image" [ref=e94]
+        - img "Client Image" [ref=e96]
+        - img "Client Image" [ref=e98]
+      - generic [ref=e99]:
+        - img "Client Image" [ref=e101]
+        - img "Client Image" [ref=e103]
+        - img "Client Image" [ref=e105]
+        - img "Client Image" [ref=e107]
+        - img "Client Image" [ref=e109]
+        - img "Client Image" [ref=e111]
+        - img "Client Image" [ref=e113]
+  - generic [ref=e116]:
+    - heading "Services that redefine fabric manufacturing and global standards" [level=2] [ref=e119]
+    - list [ref=e123]:
+      - listitem [ref=e124]:
+        - generic [ref=e125]:
+          - img "Service Image" [ref=e127]
+          - generic [ref=e128]:
+            - generic [ref=e129]:
+              - link "Fabric manufacturing" [ref=e130] [cursor=pointer]:
+                - /url: /services/fabric-manufacturing
+              - paragraph [ref=e131]: Our skilled craftsmen pay attention every detail, from fabric final stitching.
+            - link [ref=e133] [cursor=pointer]:
+              - /url: /services/fabric-manufacturing
+      - listitem [ref=e134]:
+        - generic [ref=e135]:
+          - img "Service Image" [ref=e137]
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - link "Textile design & development" [ref=e140] [cursor=pointer]:
+                - /url: /services/textile-design-development
+              - paragraph [ref=e141]: Our fabric dyeing services allow you to breathe new life into your textiles.
+            - link [ref=e143] [cursor=pointer]:
+              - /url: /services/textile-design-development
+      - listitem [ref=e144]:
+        - generic [ref=e145]:
+          - img "Service Image" [ref=e147]
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - link "Fabric dyeing & printing" [ref=e150] [cursor=pointer]:
+                - /url: /services/fabric-dyeing-printing
+              - paragraph [ref=e151]: We pride ourselves on our craftsman ship and customer satisfaction.
+            - link [ref=e153] [cursor=pointer]:
+              - /url: /services/fabric-dyeing-printing
+      - listitem [ref=e154]:
+        - generic [ref=e155]:
+          - img "Service Image" [ref=e157]
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - link "Sewing & garment production" [ref=e160] [cursor=pointer]:
+                - /url: /services/sewing-garment-production
+              - paragraph [ref=e161]: Our fabric repair services focus on mending restoring damaged textiles.
+            - link [ref=e163] [cursor=pointer]:
+              - /url: /services/sewing-garment-production
+  - generic [ref=e167]:
+    - heading "The complete process transforms threads into quality" [level=2] [ref=e171]: The complete process transforms threads into quality
+    - generic [ref=e173]:
+      - generic [ref=e174]:
+        - generic [ref=e175]:
+          - heading "Production of fabric" [level=3] [ref=e176]
+          - paragraph [ref=e177]: From selecting premium raw materials to weaving, dyeing, and finishing, every step
+        - generic [ref=e179]: Step 01
+      - generic [ref=e180]:
+        - generic [ref=e181]:
+          - heading "Exportation globally" [level=3] [ref=e182]
+          - paragraph [ref=e183]: With a strong global network compliance with international trade standards
+        - generic [ref=e185]: Step 02
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - heading "Quality control & inspection" [level=3] [ref=e188]
+          - paragraph [ref=e189]: We ensure every product meets the highest standards safety, durability, performance
+        - generic [ref=e191]: Step 03
+  - generic [ref=e194]:
+    - generic [ref=e195]:
+      - heading "Innovating textiles in sectors empowering every future" [level=2] [ref=e197]
+      - paragraph [ref=e199]: From fashion to furniture, automobiles to healthcare our fabrics textile power a wide range of industries to worldwide
+    - generic [ref=e201]:
+      - generic [ref=e203]:
+        - img "Image"
+        - generic [ref=e204]: Medical & Healthcare section
+      - generic [ref=e206]:
+        - img "Image"
+        - generic [ref=e207]: Fashion and Apparel
+      - generic [ref=e209]:
+        - img "Image"
+        - generic [ref=e210]: Luxury & Lifestyle
+      - generic [ref=e212]:
+        - img "Image"
+        - generic [ref=e213]: Industrial textiles
+      - generic [ref=e215]:
+        - img "Image"
+        - generic [ref=e216]: Automotive & Transport
+  - generic [ref=e218]:
+    - generic:
+      - img "Bg Shadow"
+      - img "Bg Shadow"
+      - img "Bg Shadow"
+    - generic [ref=e220]:
+      - heading "Where creativity meets fabric discover our work in production" [level=2] [ref=e223]
+      - generic [ref=e224]:
+        - generic [ref=e226]:
+          - generic [ref=e227]: "["
+          - generic [ref=e228]:
+            - generic [ref=e229]: "01"
+            - generic [ref=e230]: "02"
+            - generic [ref=e231]: "03"
+            - generic [ref=e232]: "04"
+          - generic [ref=e233]: /04]
+        - generic [ref=e234]:
+          - list [ref=e237]:
+            - listitem [ref=e238]:
+              - generic [ref=e239]:
+                - img "Project Image" [ref=e241]
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - generic [ref=e244]:
+                      - link "Sustainable line collection" [ref=e245] [cursor=pointer]:
+                        - /url: /projects/sustainable-line-collection
+                      - generic [ref=e246]: Sustainable fabric, Fashion apparel
+                    - link [ref=e248] [cursor=pointer]:
+                      - /url: /projects/sustainable-line-collection
+                  - generic [ref=e249]:
+                    - generic [ref=e250]:
+                      - img "Icon" [ref=e251]
+                      - generic [ref=e252]:
+                        - generic [ref=e253]: "Materials used:"
+                        - generic [ref=e254]: Organic linen
+                    - generic [ref=e255]:
+                      - img "Icon" [ref=e256]
+                      - generic [ref=e257]:
+                        - generic [ref=e258]: "Location:"
+                        - generic [ref=e259]: San francisco, USA
+          - list [ref=e262]:
+            - listitem [ref=e263]:
+              - generic [ref=e264]:
+                - img "Project Image" [ref=e266]
+                - generic [ref=e267]:
+                  - generic [ref=e268]:
+                    - generic [ref=e269]:
+                      - link "Luxury silk drapes" [ref=e270] [cursor=pointer]:
+                        - /url: /projects/luxury-silk-drapes
+                      - generic [ref=e271]: Interior fabrics, Silk
+                    - link [ref=e273] [cursor=pointer]:
+                      - /url: /projects/luxury-silk-drapes
+                  - generic [ref=e274]:
+                    - generic [ref=e275]:
+                      - img "Icon" [ref=e276]
+                      - generic [ref=e277]:
+                        - generic [ref=e278]: "Materials used:"
+                        - generic [ref=e279]: Cashmere, Merino
+                    - generic [ref=e280]:
+                      - img "Icon" [ref=e281]
+                      - generic [ref=e282]:
+                        - generic [ref=e283]: "Location:"
+                        - generic [ref=e284]: Sydney, Australia
+          - list [ref=e287]:
+            - listitem [ref=e288]:
+              - generic [ref=e289]:
+                - img "Project Image" [ref=e291]
+                - generic [ref=e292]:
+                  - generic [ref=e293]:
+                    - generic [ref=e294]:
+                      - link "Digital print sportswear" [ref=e295] [cursor=pointer]:
+                        - /url: /projects/digital-print-sportswear
+                      - generic [ref=e296]: Sportswear, Polyester, Printing
+                    - link [ref=e298] [cursor=pointer]:
+                      - /url: /projects/digital-print-sportswear
+                  - generic [ref=e299]:
+                    - generic [ref=e300]:
+                      - img "Icon" [ref=e301]
+                      - generic [ref=e302]:
+                        - generic [ref=e303]: "Materials used:"
+                        - generic [ref=e304]: Polyester-spandex
+                    - generic [ref=e305]:
+                      - img "Icon" [ref=e306]
+                      - generic [ref=e307]:
+                        - generic [ref=e308]: "Location:"
+                        - generic [ref=e309]: Berlin, Germany
+          - list [ref=e312]:
+            - listitem [ref=e313]:
+              - generic [ref=e314]:
+                - img "Project Image" [ref=e316]
+                - generic [ref=e317]:
+                  - generic [ref=e318]:
+                    - generic [ref=e319]:
+                      - link "Eco-Friendly jute bags" [ref=e320] [cursor=pointer]:
+                        - /url: /projects/eco-friendly-jute-bags
+                      - generic [ref=e321]: Accessories, Bags, Eco-Friendly
+                    - link [ref=e323] [cursor=pointer]:
+                      - /url: /projects/eco-friendly-jute-bags
+                  - generic [ref=e324]:
+                    - generic [ref=e325]:
+                      - img "Icon" [ref=e326]
+                      - generic [ref=e327]:
+                        - generic [ref=e328]: "Materials used:"
+                        - generic [ref=e329]: Natural jute, cotton
+                    - generic [ref=e330]:
+                      - img "Icon" [ref=e331]
+                      - generic [ref=e332]:
+                        - generic [ref=e333]: "Location:"
+                        - generic [ref=e334]: Istanbul, Turkey
+  - generic [ref=e337]:
+    - heading "Our clients words reflect the passion behind every fabric" [level=2] [ref=e340]: Our clients words reflect the passion behind every fabric
+    - region "carousel" [ref=e342]:
+      - generic [ref=e343]:
+        - group "1 of 4" [ref=e344]:
+          - generic [ref=e345]:
+            - img "Testimonial image" [ref=e347]
+            - generic [ref=e348]:
+              - generic [ref=e349]:
+                - img "Star Img"
+                - blockquote [ref=e350]: “We needed a reliable partner to support our growth and Cale delivered beyond our expectations their cloud best reliable solutions“
+              - generic [ref=e352]:
+                - generic [ref=e353]: Customer manager
+                - generic [ref=e354]: Jenny wilson
+        - group [ref=e355]:
+          - generic [ref=e356]:
+            - img [ref=e358]
+            - generic [ref=e359]:
+              - blockquote [ref=e361]: “We’ve been working with infactory for years, and their commitment to quality and efficiency is unmatched. Their precision best engineering. ”
+              - generic [ref=e362]:
+                - generic [ref=e363]: Quality specialist
+                - generic [ref=e364]: Tom brown
+        - group [ref=e365]:
+          - generic [ref=e366]:
+            - img [ref=e368]
+            - generic [ref=e369]:
+              - blockquote [ref=e371]: “Their precision engineering and attention to detail have significantly improved our production line. We highly recommend them.“
+              - generic [ref=e373]:
+                - generic [ref=e374]: Technicians
+                - generic [ref=e375]: Anna white
+        - group [ref=e376]:
+          - generic [ref=e377]:
+            - img [ref=e379]
+            - generic [ref=e380]:
+              - blockquote [ref=e382]: “We’ve been working with industry for years, and their commitment to quality and efficiency is etched. Their precision engineering“
+              - generic [ref=e384]:
+                - generic [ref=e385]: Creative director
+                - generic [ref=e386]: Eleanor whitmor
+  - generic [ref=e388]:
+    - generic:
+      - img "Bg Shadow"
+      - img "Bg Shadow"
+      - img "Bg Shadow"
+    - generic [ref=e391]:
+      - generic [ref=e393]:
+        - heading "Detailed FAQ to clarify everything you want" [level=2] [ref=e394]
+        - paragraph [ref=e395]: It is additionally connected with production clothes crude material of textiles is the fiber.
+      - generic [ref=e396]:
+        - generic [ref=e397]:
+          - img "Single Img"
+        - generic [ref=e398]:
+          - img "Single Img"
+      - generic [ref=e400]:
+        - button "What types of fabrics do you manufacture? icon icon" [ref=e403] [cursor=pointer]:
+          - generic [ref=e404]: What types of fabrics do you manufacture?
+          - generic [ref=e406]:
+            - img "icon" [ref=e407]
+            - img "icon" [ref=e408]
+        - button "What is the minimum order quantity? icon icon" [ref=e411] [cursor=pointer]:
+          - generic [ref=e412]: What is the minimum order quantity?
+          - generic [ref=e414]:
+            - img "icon" [ref=e415]
+            - img "icon" [ref=e416]
+        - button "Do you ship internationally? icon icon" [ref=e419] [cursor=pointer]:
+          - generic [ref=e420]: Do you ship internationally?
+          - generic [ref=e422]:
+            - img "icon" [ref=e423]
+            - img "icon" [ref=e424]
+        - button "Can you handle urgent or rush orders? icon icon" [ref=e427] [cursor=pointer]:
+          - generic [ref=e428]: Can you handle urgent or rush orders?
+          - generic [ref=e430]:
+            - img "icon" [ref=e431]
+            - img "icon" [ref=e432]
+  - generic [ref=e435]:
+    - heading "From fibers to fashion stories, guides and innovations in textiles" [level=2] [ref=e438]: From fibers to fashion stories, guides and innovations in textiles
+    - region "carousel" [ref=e440]:
+      - generic [ref=e441]:
+        - group "1 of 4" [ref=e442]:
+          - list [ref=e445]:
+            - listitem [ref=e446]:
+              - link "Blog Img Icon Textile industry Icon May 14, 2025 World of textile design and fashion innovation" [ref=e447] [cursor=pointer]:
+                - /url: /blogs/world-of-textile-design-and-fashion-innovation
+                - img "Blog Img" [ref=e450]
+                - generic [ref=e451]:
+                  - generic [ref=e452]:
+                    - generic [ref=e453]:
+                      - img "Icon"
+                      - generic [ref=e454]: Textile industry
+                    - generic [ref=e455]:
+                      - img "Icon"
+                      - generic [ref=e456]: May 14, 2025
+                  - heading "World of textile design and fashion innovation" [level=3] [ref=e458]
+        - group [ref=e459]:
+          - list [ref=e462]:
+            - listitem [ref=e463]:
+              - link [ref=e464] [cursor=pointer]:
+                - /url: /blogs/the-story-of-a-silk-lends-cotton-like-comfort-rayon
+                - img [ref=e467]
+                - generic [ref=e468]:
+                  - generic [ref=e469]:
+                    - generic [ref=e471]: Market insights
+                    - generic [ref=e473]: July 20, 2024
+                  - heading [level=3] [ref=e475]: The story of a silk lends cotton like comfort rayon
+        - group [ref=e476]:
+          - list [ref=e479]:
+            - listitem [ref=e480]:
+              - link [ref=e481] [cursor=pointer]:
+                - /url: /blogs/educating-the-next-generation-of-textile-designers
+                - img [ref=e484]
+                - generic [ref=e485]:
+                  - generic [ref=e486]:
+                    - generic [ref=e488]: Education
+                    - generic [ref=e490]: November 29, 2024
+                  - heading [level=3] [ref=e492]: Educating the next generation of textile designers
+        - group [ref=e493]:
+          - list [ref=e496]:
+            - listitem [ref=e497]:
+              - link [ref=e498] [cursor=pointer]:
+                - /url: /blogs/quality-control-in-fashion-textile-manufacturing
+                - img [ref=e501]
+                - generic [ref=e502]:
+                  - generic [ref=e503]:
+                    - generic [ref=e505]: Fashion control
+                    - generic [ref=e507]: May 21, 2025
+                  - heading [level=3] [ref=e509]: Quality control in fashion textile manufacturing
+      - text:  
+  - generic [ref=e512]:
+    - generic [ref=e514]:
+      - generic [ref=e516]:
+        - link "Logo" [ref=e518] [cursor=pointer]:
+          - /url: /
+          - img "Logo" [ref=e519]
+        - heading "We have built a world wide reputation industry leader in textiles." [level=2] [ref=e521]
+        - form "Email Form" [ref=e524]:
+          - textbox "Enter your email" [ref=e525]
+          - button "Submit" [disabled] [ref=e526]
+          - generic [ref=e527]: Stay tuned and subscribe to our newsletter.
+      - generic [ref=e528]:
+        - generic [ref=e529]:
+          - generic [ref=e530]:
+            - generic [ref=e532]: Explore
+            - generic [ref=e533]:
+              - link "Home 01" [ref=e534] [cursor=pointer]:
+                - /url: /
+              - link "Home 02" [ref=e535] [cursor=pointer]:
+                - /url: /home-2
+              - link "About" [ref=e536] [cursor=pointer]:
+                - /url: /about-us
+              - link "Service" [ref=e537] [cursor=pointer]:
+                - /url: /services
+              - link "Portfolio" [ref=e538] [cursor=pointer]:
+                - /url: /project
+              - link "Blog" [ref=e539] [cursor=pointer]:
+                - /url: /blog
+              - link "Contact" [ref=e540] [cursor=pointer]:
+                - /url: /contact
+          - generic [ref=e541]:
+            - generic [ref=e543]: Utility pages
+            - generic [ref=e544]:
+              - link "Password protected" [ref=e545] [cursor=pointer]:
+                - /url: https://fabrico-ttm.webflow.io/401
+              - link "404 Page" [ref=e546] [cursor=pointer]:
+                - /url: https://fabrico-ttm.webflow.io/404
+              - link "License" [ref=e547] [cursor=pointer]:
+                - /url: /info-pages/licenses
+              - link "Changelog" [ref=e548] [cursor=pointer]:
+                - /url: /info-pages/changelog
+              - link "Style guide" [ref=e549] [cursor=pointer]:
+                - /url: /info-pages/style-guide
+              - link "Instruction" [ref=e550] [cursor=pointer]:
+                - /url: /info-pages/instruction
+          - generic [ref=e551]:
+            - generic [ref=e553]: Visit us
+            - generic [ref=e555]: 422 Melrose ,Los Angeles, CA 90036, USA
+          - generic [ref=e556]:
+            - generic [ref=e558]: Contact
+            - generic [ref=e559]:
+              - link "info.business@gmail.com" [ref=e560] [cursor=pointer]:
+                - /url: mailto:info@example.com
+              - link "+1 (0) 333 20 98 40" [ref=e561] [cursor=pointer]:
+                - /url: tel:+01234569870
+        - generic [ref=e563]:
+          - link "Facebook" [ref=e564] [cursor=pointer]:
+            - /url: https://www.facebook.com/
+            - generic [ref=e565]: Facebook
+          - link "Instagram" [ref=e566] [cursor=pointer]:
+            - /url: https://www.instagram.com/
+            - generic [ref=e567]: Instagram
+          - link "Twitter" [ref=e568] [cursor=pointer]:
+            - /url: https://twitter.com/
+            - generic [ref=e569]: Twitter
+          - link "LinkedIn" [ref=e570] [cursor=pointer]:
+            - /url: https://www.linkedin.com/
+            - generic [ref=e571]: LinkedIn
+    - generic [ref=e574]:
+      - text: ©
+      - link "Fabrico" [ref=e575] [cursor=pointer]:
+        - /url: /
+      - text: All rights reserved. Template by
+      - link "Themetechmount" [ref=e576] [cursor=pointer]:
+        - /url: https://webflow.com/templates/designers/themetechmount
+      - text: powered by
+      - link "Webflow" [ref=e577] [cursor=pointer]:
+        - /url: https://webflow.com/
+  - link "badge logo More Templates" [ref=e579] [cursor=pointer]:
+    - /url: https://themetechmount.com/theme-category/webflow-template/
+    - generic [ref=e580]:
+      - img "badge logo" [ref=e582]
+      - generic [ref=e584]: More Templates

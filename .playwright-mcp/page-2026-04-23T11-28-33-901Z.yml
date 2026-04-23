@@ -1,0 +1,141 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Fabrico" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "Fabrico" [ref=e5]
+      - navigation [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - button "Fabrics" [ref=e9]:
+          - text: Fabrics
+          - img [ref=e10]
+        - link "About" [ref=e12] [cursor=pointer]:
+          - /url: "#about"
+        - link "Journal" [ref=e13] [cursor=pointer]:
+          - /url: /blog
+      - link "Contact" [ref=e14] [cursor=pointer]:
+        - /url: /contact
+        - generic:
+          - img
+        - generic [ref=e15]: Contact
+  - main [ref=e16]:
+    - generic [ref=e22]:
+      - generic [ref=e24]: Innovating textiles, Inspiring fashion
+      - heading "Weaving dreams into reality with every thread" [level=1] [ref=e25]
+      - link "Explore our fabrics" [ref=e27] [cursor=pointer]:
+        - /url: /services
+        - generic:
+          - img
+        - generic [ref=e28]: Explore our fabrics
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - img "Weaving looms at the Fabrico mill" [ref=e34]
+        - img "Textile designer inspecting fabric" [ref=e36]
+      - generic [ref=e37]:
+        - generic [ref=e39]: About Fabrico
+        - heading "Woven from tradition, finished with precision." [level=2] [ref=e40]
+        - paragraph [ref=e41]: Since 1998, Fabrico has partnered with ateliers, designers and heritage houses to bring textiles to life. Our family-run mill brings together master weavers, colourists and engineers under one roof — shaping fibres into fabrics that carry both craft and conscience.
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - term [ref=e44]: 25+
+            - definition [ref=e45]: Years of craft
+          - generic [ref=e46]:
+            - term [ref=e47]: 500+
+            - definition [ref=e48]: Partners worldwide
+          - generic [ref=e49]:
+            - term [ref=e50]: 10K+
+            - definition [ref=e51]: Fabric varieties
+          - generic [ref=e52]:
+            - term [ref=e53]: 40+
+            - definition [ref=e54]: Industry awards
+        - link "Our story" [ref=e56] [cursor=pointer]:
+          - /url: /about-us
+          - generic:
+            - img
+          - generic [ref=e57]: Our story
+  - contentinfo [ref=e58]:
+    - generic [ref=e62]:
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - link "Fabrico" [ref=e66] [cursor=pointer]:
+            - /url: /
+            - img "Fabrico" [ref=e67]
+          - heading "We have built a world wide reputation industry leader in textiles." [level=2] [ref=e68]
+          - generic [ref=e69]:
+            - textbox "Enter your email" [ref=e70]
+            - button "Subscribe" [ref=e71]:
+              - img [ref=e72]
+          - paragraph [ref=e74]: Stay tuned and subscribe to our newsletter.
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "Explore" [level=4] [ref=e78]
+              - list [ref=e79]:
+                - listitem [ref=e80]:
+                  - link "Home 01" [ref=e81] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e82]:
+                  - link "Home 02" [ref=e83] [cursor=pointer]:
+                    - /url: /home-2
+                - listitem [ref=e84]:
+                  - link "About" [ref=e85] [cursor=pointer]:
+                    - /url: /about-us
+                - listitem [ref=e86]:
+                  - link "Service" [ref=e87] [cursor=pointer]:
+                    - /url: /services
+                - listitem [ref=e88]:
+                  - link "Portfolio" [ref=e89] [cursor=pointer]:
+                    - /url: /project
+                - listitem [ref=e90]:
+                  - link "Blog" [ref=e91] [cursor=pointer]:
+                    - /url: /blog
+                - listitem [ref=e92]:
+                  - link "Contact" [ref=e93] [cursor=pointer]:
+                    - /url: /contact
+              - heading "Visit us" [level=4] [ref=e94]
+              - paragraph [ref=e95]:
+                - text: 422 Melrose, Los Angeles,
+                - text: CA 90036, USA
+            - generic [ref=e96]:
+              - heading "Utility pages" [level=4] [ref=e97]
+              - list [ref=e98]:
+                - listitem [ref=e99]:
+                  - link "Password protected" [ref=e100] [cursor=pointer]:
+                    - /url: /password
+                - listitem [ref=e101]:
+                  - link "404 Page" [ref=e102] [cursor=pointer]:
+                    - /url: /404
+                - listitem [ref=e103]:
+                  - link "License" [ref=e104] [cursor=pointer]:
+                    - /url: /license
+                - listitem [ref=e105]:
+                  - link "Changelog" [ref=e106] [cursor=pointer]:
+                    - /url: /changelog
+                - listitem [ref=e107]:
+                  - link "Style guide" [ref=e108] [cursor=pointer]:
+                    - /url: /info-pages/style-guide
+                - listitem [ref=e109]:
+                  - link "Instruction" [ref=e110] [cursor=pointer]:
+                    - /url: /instruction
+              - heading "Contact" [level=4] [ref=e111]
+              - link "info.business@gmail.com" [ref=e112] [cursor=pointer]:
+                - /url: mailto:info.business@gmail.com
+              - link "+1 (0) 333 20 98 40" [ref=e113] [cursor=pointer]:
+                - /url: tel:+10333209840
+          - list [ref=e114]:
+            - listitem [ref=e115]:
+              - link "Facebook" [ref=e116] [cursor=pointer]:
+                - /url: https://facebook.com
+            - listitem [ref=e117]:
+              - link "Instagram" [ref=e118] [cursor=pointer]:
+                - /url: https://instagram.com
+            - listitem [ref=e119]:
+              - link "Twitter" [ref=e120] [cursor=pointer]:
+                - /url: https://twitter.com
+            - listitem [ref=e121]:
+              - link "LinkedIn" [ref=e122] [cursor=pointer]:
+                - /url: https://linkedin.com
+      - paragraph [ref=e123]: © Fabrico. All rights reserved. Crafted in India by Vastra Studio, Mumbai.
+  - button "Open Next.js Dev Tools" [ref=e129] [cursor=pointer]:
+    - img [ref=e130]
