@@ -29,3 +29,25 @@ body {
 .font-display {
   font-family: var(--font-display), Georgia, serif;
 }
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+html.smooth-ready [data-reveal]:not([data-reveal="stagger"]):not([data-reveal="parallax-wrap"]) {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+html.smooth-ready [data-reveal="stagger"] > * {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.smooth-ready [data-reveal],
+  html.smooth-ready [data-reveal="stagger"] > * {
+    opacity: 1 !important;
+  }
+}

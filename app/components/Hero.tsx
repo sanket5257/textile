@@ -20,7 +20,7 @@ export default function Hero() {
 
       <div className="mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-6 pb-16 pt-40 md:px-10 md:pb-20 lg:px-14 lg:pb-24 lg:pt-48">
         <div className="flex max-w-5xl flex-col gap-8">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3" data-reveal data-reveal-delay="0.05">
             <Image
               src="/images/hero-icon.svg"
               alt=""
@@ -33,11 +33,19 @@ export default function Hero() {
             </span>
           </div>
 
-          <h1 className="font-display text-[clamp(2.5rem,6vw,5.5rem)] font-normal leading-[1.05] tracking-tight text-white">
-            Weaving dreams into reality with every thread
+          <h1
+            className="text-[clamp(2.5rem,6vw,5.5rem)] font-semibold leading-[1.05] tracking-tight text-white"
+            data-reveal
+            data-reveal-delay="0.15"
+          >
+            Weaving{" "}
+            <span className="font-display font-normal italic">
+              dreams into reality
+            </span>{" "}
+            with every thread
           </h1>
 
-          <div className="pt-2">
+          <div className="pt-2" data-reveal data-reveal-delay="0.3">
             <Button href="/services" variant="light">
               Explore our fabrics
             </Button>

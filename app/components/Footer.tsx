@@ -37,7 +37,10 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto max-w-[1320px] px-4 pt-20 md:px-6 md:pt-24 lg:pt-28">
-        <div className="rounded-[40px] bg-[#efe7d9] px-8 py-12 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.45)] md:px-14 md:py-16 lg:px-20 lg:py-20">
+        <div
+          className="rounded-[40px] bg-[#efe7d9] px-8 py-12 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.45)] md:px-14 md:py-16 lg:px-20 lg:py-20"
+          data-reveal
+        >
           <div className="grid gap-12 lg:grid-cols-[1.1fr_1.4fr] lg:gap-16">
             <div className="flex flex-col gap-8">
               <Link href="/" className="relative block h-9 w-32">
@@ -50,12 +53,12 @@ export default function Footer() {
                 />
               </Link>
 
-              <h2 className="text-[clamp(1.75rem,3.2vw,2.75rem)] font-medium leading-[1.15] text-[#1a1a1a]">
+              <h2 className="text-[clamp(1.75rem,3.2vw,2.75rem)] font-semibold leading-[1.15] tracking-tight text-[#1a1a1a]">
                 We have built a{" "}
-                <span className="font-display italic font-normal">
+                <span className="font-display font-normal italic">
                   world wide
                 </span>{" "}
-                reputation industry leader in textiles.
+                reputation industry leader in textiles
               </h2>
 
               <form

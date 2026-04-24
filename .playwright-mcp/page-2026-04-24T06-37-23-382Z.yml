@@ -1,0 +1,375 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Fabrico" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "Fabrico" [ref=e5]
+      - navigation [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - button "Fabrics" [ref=e9]:
+          - text: Fabrics
+          - img [ref=e10]
+        - link "About" [ref=e12] [cursor=pointer]:
+          - /url: "#about"
+        - link "Journal" [ref=e13] [cursor=pointer]:
+          - /url: /blog
+      - link "Contact" [ref=e14] [cursor=pointer]:
+        - /url: /contact
+        - generic:
+          - img
+        - generic [ref=e15]: Contact
+  - main [ref=e16]:
+    - generic [ref=e22]:
+      - generic [ref=e24]: Innovating textiles, Inspiring fashion
+      - heading "Weaving dreams into reality with every thread" [level=1] [ref=e25]
+      - link "Explore our fabrics" [ref=e27] [cursor=pointer]:
+        - /url: /services
+        - generic:
+          - img
+        - generic [ref=e28]: Explore our fabrics
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - img "Weaving looms at the Fabrico mill" [ref=e34]
+        - img "Textile designer inspecting fabric" [ref=e36]
+      - generic [ref=e37]:
+        - generic [ref=e39]: About Fabrico
+        - heading "Woven from tradition, finished with precision" [level=2] [ref=e40]
+        - paragraph [ref=e41]: Since 1998, Fabrico has partnered with ateliers, designers and heritage houses to bring textiles to life. Our family-run mill brings together master weavers, colourists and engineers under one roof — shaping fibres into fabrics that carry both craft and conscience.
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - term [ref=e44]: 25+
+            - definition [ref=e45]: Years of craft
+          - generic [ref=e46]:
+            - term [ref=e47]: 500+
+            - definition [ref=e48]: Partners worldwide
+          - generic [ref=e49]:
+            - term [ref=e50]: 10K+
+            - definition [ref=e51]: Fabric varieties
+          - generic [ref=e52]:
+            - term [ref=e53]: 40+
+            - definition [ref=e54]: Industry awards
+        - link "Our story" [ref=e56] [cursor=pointer]:
+          - /url: /about-us
+          - generic:
+            - img
+          - generic [ref=e57]: Our story
+    - generic [ref=e59]:
+      - heading "We strive to shape sustainable future for fibers lasting positive impact on earth" [level=2] [ref=e60]
+      - generic [ref=e61]:
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - img [ref=e64]
+            - generic [ref=e67]: Sustainable sourcing
+          - listitem [ref=e68]:
+            - img [ref=e69]
+            - generic [ref=e72]: Closed loop production
+          - listitem [ref=e73]:
+            - img [ref=e74]
+            - generic [ref=e77]: Water stewardship
+          - listitem [ref=e78]:
+            - img [ref=e79]
+            - generic [ref=e82]: Global collaboration
+        - generic [ref=e83]:
+          - img "Fabric sample selection" [ref=e85]
+          - img "Mill production floor" [ref=e87]
+        - generic [ref=e88]:
+          - paragraph [ref=e89]: Our purpose is to build a global fiber and materials production.
+          - link "Discover textures" [ref=e90] [cursor=pointer]:
+            - /url: /about-us
+    - generic [ref=e94]:
+      - heading "Cotton to technical textiles exploring fabrics and their standards" [level=2] [ref=e95]
+      - generic [ref=e96]:
+        - article [ref=e97]:
+          - img [ref=e100]
+          - heading "Natural fabrics" [level=3] [ref=e104]
+          - list [ref=e105]:
+            - listitem [ref=e106]: Cotton
+            - listitem [ref=e108]: Leather
+            - listitem [ref=e110]: Bamboo
+            - listitem [ref=e112]: Hemp
+            - listitem [ref=e114]: Silk
+        - article [ref=e116]:
+          - img [ref=e119]
+          - heading "Synthetic fabrics" [level=3] [ref=e126]
+          - list [ref=e127]:
+            - listitem [ref=e128]: Satin
+            - listitem [ref=e130]: Nylon
+            - listitem [ref=e132]: Acrylic
+            - listitem [ref=e134]: Spandex
+            - listitem [ref=e136]: Lycra
+        - article [ref=e138]:
+          - img [ref=e141]
+          - heading "Blended fabrics" [level=3] [ref=e146]
+          - list [ref=e147]:
+            - listitem [ref=e148]: Wool
+            - listitem [ref=e150]: Linen
+            - listitem [ref=e152]: Tencel
+            - listitem [ref=e154]: Lycra
+            - listitem [ref=e156]: Polyester
+        - article [ref=e158]:
+          - img [ref=e161]
+          - heading "Specialty fabrics" [level=3] [ref=e165]
+          - list [ref=e166]:
+            - listitem [ref=e167]: Velvet
+            - listitem [ref=e169]: Velour
+            - listitem [ref=e171]: Fleece
+            - listitem [ref=e173]: Sherpa
+            - listitem [ref=e175]: Crepe
+    - generic [ref=e178]:
+      - heading "Comprehensive fabric solutions from design and development to global distribution" [level=2] [ref=e179]
+      - generic [ref=e180]:
+        - article [ref=e181]:
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - heading "Fabric manufacturing" [level=3] [ref=e184]
+              - paragraph [ref=e185]: Begins with selecting the base fibre — quality at this stage depends on fibre length, fineness, strength and cleanliness.
+            - link "Explore services" [ref=e186] [cursor=pointer]:
+              - /url: /services
+          - img "Fabric manufacturing" [ref=e188]
+        - article [ref=e189]:
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - heading "Textile design & development" [level=3] [ref=e192]
+              - paragraph [ref=e193]: The creative and technical process of crafting fabrics with specific aesthetic appeal, functional performance and market relevance.
+            - link "Explore services" [ref=e194] [cursor=pointer]:
+              - /url: /services
+          - img "Textile design & development" [ref=e196]
+        - article [ref=e197]:
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - heading "Fabric dyeing & printing" [level=3] [ref=e200]
+              - paragraph [ref=e201]: Two essential processes that bring colour, pattern and life to textiles — from uniform tones to layered prints.
+            - link "Explore services" [ref=e202] [cursor=pointer]:
+              - /url: /services
+        - article [ref=e205]:
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - heading "Sewing & garment production" [level=3] [ref=e208]
+              - paragraph [ref=e209]: Turning fabric into finished clothing or textile products through cutting, stitching, assembling and finishing.
+            - link "Explore services" [ref=e210] [cursor=pointer]:
+              - /url: /services
+    - generic [ref=e217]:
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - generic [ref=e221]: 25+
+          - generic [ref=e222]: Years of excellence
+        - generic [ref=e223]:
+          - generic [ref=e224]: 50+
+          - generic [ref=e225]: Global reach countries
+        - generic [ref=e226]:
+          - generic [ref=e227]: 12M+
+          - generic [ref=e228]: Designed & Produced
+      - generic [ref=e229]:
+        - heading "Partner with us to bring your textile vision to life" [level=2] [ref=e230]
+        - list [ref=e231]:
+          - listitem [ref=e232]:
+            - img [ref=e233]
+            - generic [ref=e236]: B2B membership
+          - listitem [ref=e237]:
+            - img [ref=e238]
+            - generic [ref=e241]: Global sourcing & distribution
+          - listitem [ref=e242]:
+            - img [ref=e243]
+            - generic [ref=e246]: Emerge fashion accelerator
+        - link "Let's create together" [ref=e247] [cursor=pointer]:
+          - /url: /contact
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e256]: "01"
+        - generic [ref=e260]: "02"
+        - generic [ref=e264]: "03"
+        - generic [ref=e268]: "04"
+        - generic [ref=e272]: "05"
+      - list [ref=e273]:
+        - listitem [ref=e274]:
+          - generic [ref=e276]:
+            - generic [ref=e277]: Creative director
+            - generic [ref=e278]: Eleanor Whitmor
+        - listitem [ref=e279]:
+          - generic [ref=e281]:
+            - generic [ref=e282]: Lead fabric designer
+            - generic [ref=e283]: Emma Boston
+        - listitem [ref=e284]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: Sourcing & procurement manager
+            - generic [ref=e288]: James Fairchild
+        - listitem [ref=e289]:
+          - generic [ref=e291]:
+            - generic [ref=e292]: Dyeing & finishing supervisor
+            - generic [ref=e293]: Olivia Harrington
+        - listitem [ref=e294]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: Marketing & brand manager
+            - generic [ref=e298]: Harriet Kingsley
+    - generic [ref=e299]:
+      - heading "Where creativity meets fabric discover our work in production" [level=2] [ref=e301]
+      - generic [ref=e302]:
+        - generic [ref=e303]:
+          - article [ref=e304]:
+            - generic [ref=e305]:
+              - heading "Sustainable line collection" [level=3] [ref=e306]
+              - paragraph [ref=e307]: Sustainable fabric, Fashion apparel
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - img [ref=e312]
+                - generic [ref=e315]: "Materials used: Organic linen"
+              - generic [ref=e316]:
+                - img [ref=e317]
+                - generic [ref=e320]: "Location: San Francisco, USA"
+          - article [ref=e321]:
+            - generic [ref=e322]:
+              - heading "Digital print sportswear" [level=3] [ref=e323]
+              - paragraph [ref=e324]: Sportswear, Polyester, Printing
+            - generic [ref=e327]:
+              - generic [ref=e328]:
+                - img [ref=e329]
+                - generic [ref=e332]: "Materials used: Polyester-spandex"
+              - generic [ref=e333]:
+                - img [ref=e334]
+                - generic [ref=e337]: "Location: Berlin, Germany"
+          - article [ref=e338]:
+            - generic [ref=e339]:
+              - heading "Eco-friendly jute bags" [level=3] [ref=e340]
+              - paragraph [ref=e341]: Accessories, Natural fibres
+            - generic [ref=e344]:
+              - generic [ref=e345]:
+                - img [ref=e346]
+                - generic [ref=e349]: "Materials used: Natural jute, cotton"
+              - generic [ref=e350]:
+                - img [ref=e351]
+                - generic [ref=e354]: "Location: Istanbul, Turkey"
+          - article [ref=e355]:
+            - generic [ref=e356]:
+              - heading "Recycled fabric initiative" [level=3] [ref=e357]
+              - paragraph [ref=e358]: Sustainability, Recycled
+            - generic [ref=e361]:
+              - generic [ref=e362]:
+                - img [ref=e363]
+                - generic [ref=e366]: "Materials used: Cotton blend"
+              - generic [ref=e367]:
+                - img [ref=e368]
+                - generic [ref=e371]: "Location: Los Angeles, USA"
+          - article [ref=e372]:
+            - generic [ref=e373]:
+              - heading "Luxury silk drapes" [level=3] [ref=e374]
+              - paragraph [ref=e375]: Interiors, Premium
+            - generic [ref=e378]:
+              - generic [ref=e379]:
+                - img [ref=e380]
+                - generic [ref=e383]: "Materials used: Cashmere, merino"
+              - generic [ref=e384]:
+                - img [ref=e385]
+                - generic [ref=e388]: "Location: Sydney, Australia"
+        - generic [ref=e389]:
+          - button "Previous project" [ref=e390]:
+            - img [ref=e391]
+          - button "Next project" [ref=e393]:
+            - img [ref=e394]
+    - generic [ref=e396]:
+      - generic [ref=e398]:
+        - heading "From fibers to fashion stories, guides and innovations in textiles" [level=2] [ref=e399]
+        - generic [ref=e400]:
+          - button "Previous post" [ref=e401]:
+            - img [ref=e402]
+          - button "Next post" [ref=e404]:
+            - img [ref=e405]
+      - generic [ref=e407]:
+        - article [ref=e408]:
+          - generic [ref=e409]:
+            - generic [ref=e410]:
+              - img [ref=e411]
+              - text: Fashion & retail
+            - generic [ref=e414]:
+              - img [ref=e415]
+              - text: Jun 22, 2024
+          - heading "One best solution for textiles fabrics available" [level=3] [ref=e418]:
+            - link "One best solution for textiles fabrics available" [ref=e419] [cursor=pointer]:
+              - /url: /blog
+        - article [ref=e422]:
+          - generic [ref=e423]:
+            - generic [ref=e424]:
+              - img [ref=e425]
+              - text: Circular fashion
+            - generic [ref=e428]:
+              - img [ref=e429]
+              - text: Mar 21, 2024
+          - heading "Evolution of textile and fabric manufacturing" [level=3] [ref=e432]:
+            - link "Evolution of textile and fabric manufacturing" [ref=e433] [cursor=pointer]:
+              - /url: /blog
+        - article [ref=e436]:
+          - generic [ref=e437]:
+            - generic [ref=e438]:
+              - img [ref=e439]
+              - text: Textile industry
+            - generic [ref=e442]:
+              - img [ref=e443]
+              - text: May 14, 2025
+          - heading "World of textile design and fashion innovation" [level=3] [ref=e446]:
+            - link "World of textile design and fashion innovation" [ref=e447] [cursor=pointer]:
+              - /url: /blog
+  - contentinfo [ref=e450]:
+    - generic [ref=e454]:
+      - generic [ref=e456]:
+        - generic [ref=e457]:
+          - link "Fabrico" [ref=e458] [cursor=pointer]:
+            - /url: /
+            - img "Fabrico" [ref=e459]
+          - heading "We have built a world wide reputation industry leader in textiles" [level=2] [ref=e460]
+          - generic [ref=e461]:
+            - textbox "Enter your email" [ref=e462]
+            - button "Subscribe" [ref=e463]:
+              - img [ref=e464]
+          - paragraph [ref=e466]: Stay tuned and subscribe to our newsletter.
+        - generic [ref=e467]:
+          - generic [ref=e468]:
+            - generic [ref=e469]:
+              - heading "Explore" [level=4] [ref=e470]
+              - list [ref=e471]:
+                - listitem [ref=e472]:
+                  - link "Home 01" [ref=e473] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e474]:
+                  - link "Home 02" [ref=e475] [cursor=pointer]:
+                    - /url: /home-2
+                - listitem [ref=e476]:
+                  - link "About" [ref=e477] [cursor=pointer]:
+                    - /url: /about-us
+                - listitem [ref=e478]:
+                  - link "Service" [ref=e479] [cursor=pointer]:
+                    - /url: /services
+                - listitem [ref=e480]:
+                  - link "Portfolio" [ref=e481] [cursor=pointer]:
+                    - /url: /project
+                - listitem [ref=e482]:
+                  - link "Blog" [ref=e483] [cursor=pointer]:
+                    - /url: /blog
+                - listitem [ref=e484]:
+                  - link "Contact" [ref=e485] [cursor=pointer]:
+                    - /url: /contact
+              - heading "Visit us" [level=4] [ref=e486]
+              - paragraph [ref=e487]:
+                - text: 422 Melrose, Los Angeles,
+                - text: CA 90036, USA
+            - generic [ref=e488]:
+              - heading "Contact" [level=4] [ref=e489]
+              - link "info.business@gmail.com" [ref=e490] [cursor=pointer]:
+                - /url: mailto:info.business@gmail.com
+              - link "+1 (0) 333 20 98 40" [ref=e491] [cursor=pointer]:
+                - /url: tel:+10333209840
+          - list [ref=e492]:
+            - listitem [ref=e493]:
+              - link "Facebook" [ref=e494] [cursor=pointer]:
+                - /url: https://facebook.com
+            - listitem [ref=e495]:
+              - link "Instagram" [ref=e496] [cursor=pointer]:
+                - /url: https://instagram.com
+            - listitem [ref=e497]:
+              - link "Twitter" [ref=e498] [cursor=pointer]:
+                - /url: https://twitter.com
+            - listitem [ref=e499]:
+              - link "LinkedIn" [ref=e500] [cursor=pointer]:
+                - /url: https://linkedin.com
+      - paragraph [ref=e501]: © Fabrico. All rights reserved. Crafted in India by Vastra Studio, Mumbai.
+  - button "Open Next.js Dev Tools" [ref=e507] [cursor=pointer]:
+    - img [ref=e508]
