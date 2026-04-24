@@ -37,17 +37,12 @@ body {
   scrollbar-width: none;
 }
 
-html.smooth-ready [data-reveal]:not([data-reveal="stagger"]):not([data-reveal="parallax-wrap"]) {
-  opacity: 0;
+/*
+  Reveal elements rely on gsap.set(autoAlpha: 0) applied synchronously in the
+  useEffect of SmoothScroll. Intentionally no CSS-based hiding here — if the
+  JS init ever fails, content must remain visible.
+*/
+[data-reveal],
+[data-reveal="stagger"] > * {
   will-change: transform, opacity;
-}
-html.smooth-ready [data-reveal="stagger"] > * {
-  opacity: 0;
-  will-change: transform, opacity;
-}
-@media (prefers-reduced-motion: reduce) {
-  html.smooth-ready [data-reveal],
-  html.smooth-ready [data-reveal="stagger"] > * {
-    opacity: 1 !important;
-  }
 }
