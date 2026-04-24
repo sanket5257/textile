@@ -34,7 +34,7 @@ export default function About() {
               data-parallax="0.25"
             >
               <Image
-                src="/images/about-2.avif"
+                src="/images/about.jpg"
                 alt="Textile designer inspecting fabric"
                 fill
                 sizes="(max-width: 1024px) 60vw, 420px"

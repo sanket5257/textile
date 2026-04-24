@@ -4,7 +4,7 @@ const categories = [
   {
     title: "Natural fabrics",
     items: ["Cotton", "Leather", "Bamboo", "Hemp", "Silk"],
-    swatch: "from-[#f3d674] via-[#e88a5c] to-[#d4577a]",
+    image: "/images/fabric1.jpg",
     icon: (
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
         <path
@@ -20,7 +20,7 @@ const categories = [
   {
     title: "Synthetic fabrics",
     items: ["Satin", "Nylon", "Acrylic", "Spandex", "Lycra"],
-    swatch: "from-[#e85a3d] via-[#c94128] to-[#7a2d1f]",
+    image: "/images/fabric2.jpg",
     icon: (
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
         <circle cx="16" cy="10" r="3" stroke="currentColor" strokeWidth="1.6" />
@@ -33,7 +33,7 @@ const categories = [
   {
     title: "Blended fabrics",
     items: ["Wool", "Linen", "Tencel", "Lycra", "Polyester"],
-    swatch: "from-[#f0a35c] via-[#d77a3a] to-[#7a3a1f]",
+    image: "/images/fabric4.jpg",
     icon: (
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
         <path d="M6 6l20 20M26 6L6 26" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
@@ -44,7 +44,7 @@ const categories = [
   {
     title: "Specialty fabrics",
     items: ["Velvet", "Velour", "Fleece", "Sherpa", "Crepe"],
-    swatch: "from-[#d77a3a] via-[#a3552a] to-[#3d1a0f]",
+    image: "/images/fabric1.jpg",
     icon: (
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
         <path
@@ -112,10 +112,14 @@ export default function FabricTypes() {
             >
               <div className="flex items-start justify-between gap-4">
                 <div className="text-[#1a1a1a]">{c.icon}</div>
-                <div
-                  className={`relative h-20 w-28 overflow-hidden rounded-xl bg-gradient-to-br ${c.swatch}`}
-                >
-                  <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.3),transparent_60%)]" />
+                <div className="relative h-20 w-28 overflow-hidden rounded-xl">
+                  <Image
+                    src={c.image}
+                    alt={c.title}
+                    fill
+                    sizes="112px"
+                    className="object-cover"
+                  />
                 </div>
               </div>
               <h3 className="text-2xl font-semibold leading-tight text-[#1a1a1a]">

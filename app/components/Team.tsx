@@ -44,7 +44,7 @@ export default function Team() {
         style={{ height: `${team.length * 90}vh` }}
       >
         <div className="sticky top-0 flex h-screen items-center">
-          <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-20 md:px-10 lg:gap-28 lg:px-14">
+          <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-14 md:px-10 lg:gap-20 lg:px-14">
             <div className="relative mx-auto h-[60vh] w-full max-w-[460px] md:ml-0">
               {team.map((m, i) => {
                 const offset = i - active;
@@ -79,7 +79,7 @@ export default function Team() {
               })}
             </div>
 
-            <div className="flex flex-col gap-10 md:justify-self-end md:pl-12 lg:gap-12 lg:pl-20">
+            <div className="flex flex-col gap-8 lg:gap-10">
               <div className="flex items-center gap-3" data-reveal>
                 <Image
                   src="/images/hero-icon.svg"
@@ -92,7 +92,7 @@ export default function Team() {
                   Our team
                 </span>
               </div>
-              <ul className="flex flex-col gap-10 lg:gap-12">
+              <ul className="flex flex-col gap-7 lg:gap-9">
               {team.map((m, i) => {
                 const isActive = i === active;
                 return (

@@ -60,32 +60,36 @@ function CheckIcon() {
 
 export default function Services() {
   const wrapRef = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(0);
+  const [progress, setProgress] = useState(0);
 
   useEffect(() => {
     const onScroll = () => {
       const wrap = wrapRef.current;
       if (!wrap) return;
       const rect = wrap.getBoundingClientRect();
-      const total = wrap.offsetHeight - window.innerHeight;
-      if (total <= 0) return;
-      const progress = Math.min(Math.max(-rect.top / total, 0), 0.999);
-      const idx = Math.min(services.length - 1, Math.floor(progress * services.length));
-      setActive(idx);
+      const span = wrap.offsetHeight - window.innerHeight;
+      if (span <= 0) return;
+      const raw = Math.min(Math.max(-rect.top / span, 0), 1);
+      setProgress(raw * (services.length - 1));
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, []);
+
+  const active = Math.round(progress);
 
   const goNext = () => {
     const wrap = wrapRef.current;
     if (!wrap) return;
-    const total = wrap.offsetHeight - window.innerHeight;
+    const span = wrap.offsetHeight - window.innerHeight;
     const next = (active + 1) % services.length;
     const target =
-      wrap.offsetTop +
-      ((next + 0.5) / services.length) * total;
+      wrap.offsetTop + (next / (services.length - 1)) * span;
     window.scrollTo({ top: target, behavior: "smooth" });
   };
 
@@ -136,17 +140,17 @@ export default function Services() {
           <div className="mx-auto mt-5 flex w-full max-w-[1320px] flex-1 md:mt-6">
             <div className="relative h-full w-full overflow-hidden rounded-3xl bg-[#c9b89a] ring-1 ring-black/5">
               {services.map((s, i) => {
-                const offset = i - active;
-                const isFuture = offset > 0;
+                const delta = i - progress;
+                const tx = Math.max(0, Math.min(102, delta * 102));
                 return (
                   <div
                     key={s.title}
-                    aria-hidden={offset !== 0}
-                    className="absolute inset-0 overflow-hidden rounded-3xl shadow-[0_30px_60px_-20px_rgba(0,0,0,0.35)] transition-transform duration-[900ms] ease-[cubic-bezier(0.76,0,0.24,1)]"
+                    aria-hidden={i !== active}
+                    className="absolute inset-0 overflow-hidden rounded-3xl shadow-[0_30px_60px_-20px_rgba(0,0,0,0.35)] will-change-transform"
                     style={{
-                      transform: `translate3d(${isFuture ? 102 : 0}%, 0, 0)`,
+                      transform: `translate3d(${tx}%, 0, 0)`,
                       zIndex: i + 1,
-                      pointerEvents: offset === 0 ? "auto" : "none",
+                      pointerEvents: i === active ? "auto" : "none",
                     }}
                   >
                     <Image

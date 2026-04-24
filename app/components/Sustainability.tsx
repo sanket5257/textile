@@ -68,7 +68,7 @@ export default function Sustainability() {
           <div className="grid grid-cols-2 gap-3" data-reveal="stagger">
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#d8ccb3]">
               <Image
-                src="/images/about-1.avif"
+                src="/images/sustain1.jpg"
                 alt="Fabric sample selection"
                 fill
                 sizes="(max-width: 1024px) 50vw, 320px"
@@ -77,7 +77,7 @@ export default function Sustainability() {
             </div>
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-[#d8ccb3]">
               <Image
-                src="/images/about-2.avif"
+                src="/images/sustain2.jpg"
                 alt="Mill production floor"
                 fill
                 sizes="(max-width: 1024px) 50vw, 320px"
