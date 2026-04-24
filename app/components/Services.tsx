@@ -120,7 +120,7 @@ export default function Services() {
                 Our services
               </span>
             </div>
-            <div className="flex items-start justify-between gap-8">
+            <div className="flex items-start justify-between gap-4 md:gap-8">
               <h2 className="max-w-5xl text-[clamp(2.25rem,4.6vw,3.75rem)] font-semibold leading-[1.05] tracking-tight text-[#1a1a1a]">
                 Comprehensive{" "}
                 <span className="font-display font-normal italic">

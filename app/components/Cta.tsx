@@ -46,7 +46,7 @@ export default function Cta() {
           </span>
         </div>
         <div
-          className="relative isolate overflow-hidden rounded-[32px] p-6 md:p-10 lg:p-12"
+          className="relative isolate overflow-hidden rounded-[28px] p-4 sm:rounded-[32px] sm:p-6 md:p-10 lg:p-12"
           data-reveal="scale"
         >
           <Image
@@ -57,25 +57,27 @@ export default function Cta() {
             className="-z-10 object-cover"
           />
 
-          <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr]">
-            <div className="flex flex-col justify-end">
-              <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid gap-4 sm:gap-6 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
+            <div className="flex flex-col lg:justify-end">
+              <div className="grid grid-cols-3 gap-2 sm:gap-3">
                 {stats.map((s) => (
                   <div
                     key={s.label}
-                    className="flex flex-col gap-2 rounded-2xl border border-white/20 bg-white/10 p-5 text-[#efe7d9] shadow-[0_8px_32px_rgba(0,0,0,0.25)] backdrop-blur-xl"
+                    className="flex flex-col gap-1 rounded-xl border border-white/20 bg-white/10 p-3 text-[#efe7d9] shadow-[0_8px_32px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:gap-2 sm:rounded-2xl sm:p-5"
                   >
-                    <span className="text-3xl font-semibold leading-none md:text-4xl">
+                    <span className="text-xl font-semibold leading-none sm:text-3xl md:text-4xl">
                       {s.value}
                     </span>
-                    <span className="text-sm text-[#efe7d9]/85">{s.label}</span>
+                    <span className="text-[11px] leading-tight text-[#efe7d9]/85 sm:text-sm">
+                      {s.label}
+                    </span>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="flex flex-col justify-between gap-8 rounded-2xl border border-white/20 bg-white/10 p-7 text-[#efe7d9] shadow-[0_8px_32px_rgba(0,0,0,0.25)] backdrop-blur-xl md:p-8">
-              <h2 className="text-[clamp(1.75rem,2.6vw,2.25rem)] font-semibold leading-[1.1]">
+            <div className="flex flex-col justify-between gap-6 rounded-2xl border border-white/20 bg-white/10 p-5 text-[#efe7d9] shadow-[0_8px_32px_rgba(0,0,0,0.25)] backdrop-blur-xl sm:gap-8 sm:p-7 md:p-8">
+              <h2 className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold leading-[1.15]">
                 Partner with{" "}
                 <span className="font-display font-normal italic">us</span> to
                 bring your textile vision to life

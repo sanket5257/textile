@@ -99,7 +99,7 @@ export default function Footer() {
             </div>
 
             <div className="flex flex-col gap-10">
-              <div className="grid grid-cols-2 gap-10 md:gap-12">
+              <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:gap-12">
                 <div className="flex flex-col gap-5">
                   <h4 className="text-base font-semibold text-[#1a1a1a]">
                     Explore

@@ -43,9 +43,9 @@ export default function Team() {
         className="relative"
         style={{ height: `${team.length * 90}vh` }}
       >
-        <div className="sticky top-0 flex h-screen items-center">
-          <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-14 md:px-10 lg:gap-20 lg:px-14">
-            <div className="relative mx-auto h-[60vh] w-full max-w-[460px] md:ml-0">
+        <div className="sticky top-0 flex h-screen items-start overflow-hidden pt-20 md:items-center md:pt-0">
+          <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 items-center gap-8 px-6 md:grid-cols-2 md:gap-14 md:px-10 lg:gap-20 lg:px-14">
+            <div className="relative mx-auto h-[42vh] w-full max-w-[460px] sm:h-[50vh] md:ml-0 md:h-[60vh]">
               {team.map((m, i) => {
                 const offset = i - active;
                 const isActive = i === active;
@@ -55,7 +55,7 @@ export default function Team() {
                     key={m.name}
                     className={`absolute inset-0 origin-bottom overflow-hidden rounded-[28px] bg-gradient-to-br ${m.tone} shadow-[0_30px_60px_-20px_rgba(0,0,0,0.45)] transition-all duration-500 ease-out`}
                     style={{
-                      transform: `translateY(${offset * -8}px) translateX(${offset * -14}px) rotate(${offset * -3}deg) scale(${isActive ? 1 : 1 - Math.abs(offset) * 0.04})`,
+                      transform: `translateY(${offset * -6}px) translateX(${offset * -8}px) rotate(${offset * -1.8}deg) scale(${isActive ? 1 : 1 - Math.abs(offset) * 0.04})`,
                       zIndex: team.length - Math.abs(offset),
                       opacity: visible ? (isActive ? 1 : 0.85) : 0,
                     }}
@@ -79,7 +79,7 @@ export default function Team() {
               })}
             </div>
 
-            <div className="flex flex-col gap-8 lg:gap-10">
+            <div className="flex flex-col gap-5 md:gap-8 lg:gap-10">
               <div className="flex items-center gap-3" data-reveal>
                 <Image
                   src="/images/hero-icon.svg"
@@ -92,25 +92,25 @@ export default function Team() {
                   Our team
                 </span>
               </div>
-              <ul className="flex flex-col gap-7 lg:gap-9">
+              <ul className="flex flex-col gap-4 md:gap-7 lg:gap-9">
               {team.map((m, i) => {
                 const isActive = i === active;
                 return (
                   <li
                     key={m.name}
-                    className="grid grid-cols-[40px_1fr] items-center gap-5 transition-opacity duration-300"
+                    className="grid grid-cols-[28px_1fr] items-center gap-4 transition-opacity duration-300 md:grid-cols-[40px_1fr] md:gap-5"
                     style={{ opacity: isActive ? 1 : 0.35 }}
                   >
                     <span
                       className={`block h-[2px] transition-all duration-300 ${
-                        isActive ? "w-10 bg-[#1a1a1a]" : "w-6 bg-[#1a1a1a]/40"
+                        isActive ? "w-7 bg-[#1a1a1a] md:w-10" : "w-4 bg-[#1a1a1a]/40 md:w-6"
                       }`}
                     />
                     <div className="flex flex-col gap-1">
-                      <span className="text-xs uppercase tracking-[0.16em] text-[#1a1a1a]/65">
+                      <span className="text-[11px] uppercase tracking-[0.16em] text-[#1a1a1a]/65 md:text-xs">
                         {m.role}
                       </span>
-                      <span className="text-2xl font-semibold text-[#1a1a1a] md:text-3xl">
+                      <span className="text-lg font-semibold text-[#1a1a1a] sm:text-xl md:text-2xl lg:text-3xl">
                         {m.name}
                       </span>
                     </div>
