@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const projects = [
   {
@@ -9,37 +9,50 @@ const projects = [
     tags: "Sustainable fabric, Fashion apparel",
     materials: "Organic linen",
     location: "San Francisco, USA",
-    tone: "from-[#c9b89a] via-[#a89580] to-[#7d6f5c]",
+    image:
+      "https://images.unsplash.com/photo-1596433904500-97b901c5d274?auto=format&fit=crop&w=1400&q=80",
+    alt: "Natural linen fashion piece in soft daylight",
   },
   {
     title: "Digital print sportswear",
     tags: "Sportswear, Polyester, Printing",
     materials: "Polyester-spandex",
     location: "Berlin, Germany",
-    tone: "from-[#d7562a] via-[#b8431f] to-[#7a3a1f]",
+    image:
+      "https://images.unsplash.com/photo-1737748612418-e39bcd6503a2?auto=format&fit=crop&w=1400&q=80",
+    alt: "Athletic sportswear fabric with vivid print detail",
   },
   {
     title: "Eco-friendly jute bags",
     tags: "Accessories, Natural fibres",
     materials: "Natural jute, cotton",
     location: "Istanbul, Turkey",
-    tone: "from-[#a3856b] via-[#7d6f5c] to-[#5b4737]",
+    image:
+      "https://images.unsplash.com/photo-1572810677431-9a662da8d284?auto=format&fit=crop&w=1400&q=80",
+    alt: "Natural jute bag with woven texture",
   },
   {
     title: "Recycled fabric initiative",
     tags: "Sustainability, Recycled",
     materials: "Cotton blend",
     location: "Los Angeles, USA",
-    tone: "from-[#3a3a36] via-[#2a2a26] to-[#1a1a1a]",
+    image:
+      "https://images.unsplash.com/photo-1534639077088-d702bcf685e7?auto=format&fit=crop&w=1400&q=80",
+    alt: "Recycled cotton textiles stacked on shelves",
   },
   {
     title: "Luxury silk drapes",
     tags: "Interiors, Premium",
     materials: "Cashmere, merino",
     location: "Sydney, Australia",
-    tone: "from-[#d7c4ad] via-[#c9b89a] to-[#a3856b]",
+    image:
+      "https://images.unsplash.com/photo-1617238749996-ab4c0f9fba57?auto=format&fit=crop&w=1400&q=80",
+    alt: "Flowing silk drape fabric catching light",
   },
 ];
+
+const LOOPS = 3;
+const loopProjects = Array.from({ length: LOOPS }, () => projects).flat();
 
 function CheckIcon() {
   return (
@@ -59,19 +72,87 @@ function CheckIcon() {
 
 export default function Portfolio() {
   const trackRef = useRef<HTMLDivElement>(null);
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(projects.length);
 
-  const scrollTo = (next: number) => {
+  useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    const clamped = Math.max(0, Math.min(projects.length - 1, next));
-    const card = track.children[clamped] as HTMLElement | undefined;
+
+    const measureCopyWidth = () => {
+      const first = track.children[0] as HTMLElement | undefined;
+      const secondCopy = track.children[projects.length] as
+        | HTMLElement
+        | undefined;
+      if (!first || !secondCopy) return 0;
+      return secondCopy.offsetLeft - first.offsetLeft;
+    };
+
+    const centerCard = (el: HTMLElement, behavior: ScrollBehavior = "auto") => {
+      track.scrollTo({
+        left: el.offsetLeft - (track.clientWidth - el.clientWidth) / 2,
+        behavior,
+      });
+    };
+
+    const middleFirst = track.children[projects.length] as
+      | HTMLElement
+      | undefined;
+    if (middleFirst) centerCard(middleFirst);
+
+    let raf = 0;
+    let isWrapping = false;
+    const update = () => {
+      const copyWidth = measureCopyWidth();
+      if (copyWidth <= 0) return;
+
+      if (!isWrapping) {
+        if (track.scrollLeft < copyWidth * 0.5) {
+          isWrapping = true;
+          track.scrollLeft = track.scrollLeft + copyWidth;
+          isWrapping = false;
+        } else if (track.scrollLeft > copyWidth * (LOOPS - 0.5)) {
+          isWrapping = true;
+          track.scrollLeft = track.scrollLeft - copyWidth;
+          isWrapping = false;
+        }
+      }
+
+      const center = track.scrollLeft + track.clientWidth / 2;
+      let best = 0;
+      let bestDist = Infinity;
+      Array.from(track.children).forEach((child, i) => {
+        const el = child as HTMLElement;
+        const c = el.offsetLeft + el.offsetWidth / 2;
+        const d = Math.abs(c - center);
+        if (d < bestDist) {
+          bestDist = d;
+          best = i;
+        }
+      });
+      setIndex(best);
+    };
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(update);
+    };
+    track.addEventListener("scroll", onScroll, { passive: true });
+    update();
+    return () => {
+      track.removeEventListener("scroll", onScroll);
+      cancelAnimationFrame(raf);
+    };
+  }, []);
+
+  const step = (direction: 1 | -1) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const next = index + direction;
+    const card = track.children[next] as HTMLElement | undefined;
     if (!card) return;
     track.scrollTo({
       left: card.offsetLeft - (track.clientWidth - card.clientWidth) / 2,
       behavior: "smooth",
     });
-    setIndex(clamped);
   };
 
   return (
@@ -105,54 +186,66 @@ export default function Portfolio() {
         </h2>
       </div>
 
-      <div className="mt-12 md:mt-16">
+      <div className="mt-12 md:mt-16" data-reveal>
         <div
           ref={trackRef}
-          className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto px-[max(1.5rem,calc((100vw-720px)/2))] pb-2 md:px-[max(2.5rem,calc((100vw-720px)/2))]"
-          data-reveal="stagger"
+          className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto pb-8 px-[max(1.5rem,calc((100vw-640px)/2))] md:px-[max(2.5rem,calc((100vw-640px)/2))]"
         >
-          {projects.map((p) => (
-            <article
-              key={p.title}
-              className="flex w-[min(720px,90vw)] shrink-0 snap-center flex-col gap-5 rounded-3xl bg-white/40 p-5 ring-1 ring-[#1a1a1a]/8 md:p-7"
-            >
-              <div className="flex flex-col items-center gap-1 pt-2 text-center">
-                <h3 className="text-2xl font-semibold text-[#1a1a1a] md:text-3xl">
-                  {p.title}
-                </h3>
-                <p className="text-sm text-[#1a1a1a]/65">{p.tags}</p>
-              </div>
-              <div
-                className={`relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-gradient-to-br ${p.tone}`}
+          {loopProjects.map((p, i) => {
+            const isActive = i === index;
+            return (
+              <article
+                key={`${p.title}-${i}`}
+                className={`flex w-[min(640px,78vw)] shrink-0 snap-center flex-col gap-5 rounded-3xl bg-white/40 p-5 ring-1 ring-[#1a1a1a]/8 transition-all duration-500 ease-out md:p-7 ${
+                  isActive
+                    ? "scale-100 opacity-100"
+                    : "scale-[0.82] opacity-55"
+                }`}
               >
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(255,255,255,0.2),transparent_60%)]" />
-              </div>
-              <div className="grid grid-cols-1 gap-3 px-1 pt-2 text-sm text-[#1a1a1a]/85 sm:grid-cols-2">
-                <div className="flex items-center gap-2">
-                  <CheckIcon />
-                  <span>
-                    <span className="font-medium text-[#1a1a1a]">
-                      Materials used:
-                    </span>{" "}
-                    {p.materials}
-                  </span>
+                <div className="flex flex-col items-center gap-1 pt-2 text-center">
+                  <h3 className="text-2xl font-semibold text-[#1a1a1a] md:text-3xl">
+                    {p.title}
+                  </h3>
+                  <p className="text-sm text-[#1a1a1a]/65">{p.tags}</p>
                 </div>
-                <div className="flex items-center gap-2">
-                  <CheckIcon />
-                  <span>
-                    <span className="font-medium text-[#1a1a1a]">Location:</span>{" "}
-                    {p.location}
-                  </span>
+                <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-[#c9b89a]">
+                  <Image
+                    src={p.image}
+                    alt={p.alt}
+                    fill
+                    sizes="(min-width: 768px) 640px, 78vw"
+                    className="object-cover"
+                  />
                 </div>
-              </div>
-            </article>
-          ))}
+                <div className="grid grid-cols-1 gap-3 px-1 pt-2 text-sm text-[#1a1a1a]/85 sm:grid-cols-2">
+                  <div className="flex items-center gap-2">
+                    <CheckIcon />
+                    <span>
+                      <span className="font-medium text-[#1a1a1a]">
+                        Materials used:
+                      </span>{" "}
+                      {p.materials}
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckIcon />
+                    <span>
+                      <span className="font-medium text-[#1a1a1a]">
+                        Location:
+                      </span>{" "}
+                      {p.location}
+                    </span>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
 
         <div className="mt-8 flex items-center justify-center gap-3">
           <button
             type="button"
-            onClick={() => scrollTo(index - 1)}
+            onClick={() => step(-1)}
             aria-label="Previous project"
             className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#1a1a1a]/40 text-[#1a1a1a] transition hover:bg-[#1a1a1a] hover:text-[#efe7d9]"
           >
@@ -168,7 +261,7 @@ export default function Portfolio() {
           </button>
           <button
             type="button"
-            onClick={() => scrollTo(index + 1)}
+            onClick={() => step(1)}
             aria-label="Next project"
             className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#1a1a1a]/40 text-[#1a1a1a] transition hover:bg-[#1a1a1a] hover:text-[#efe7d9]"
           >

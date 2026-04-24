@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const posts = [
   {
@@ -31,6 +31,9 @@ const posts = [
   },
 ];
 
+const LOOPS = 3;
+const loopPosts = Array.from({ length: LOOPS }, () => posts).flat();
+
 function CheckIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden>
@@ -49,19 +52,74 @@ function CheckIcon() {
 
 export default function Blog() {
   const trackRef = useRef<HTMLDivElement>(null);
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(posts.length);
 
-  const scrollTo = (next: number) => {
+  useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    const clamped = Math.max(0, Math.min(posts.length - 1, next));
-    const card = track.children[clamped] as HTMLElement | undefined;
+
+    const measureCopyWidth = () => {
+      const first = track.children[0] as HTMLElement | undefined;
+      const secondCopy = track.children[posts.length] as
+        | HTMLElement
+        | undefined;
+      if (!first || !secondCopy) return 0;
+      return secondCopy.offsetLeft - first.offsetLeft;
+    };
+
+    const middleFirst = track.children[posts.length] as
+      | HTMLElement
+      | undefined;
+    if (middleFirst) {
+      track.scrollLeft = middleFirst.offsetLeft - 24;
+    }
+
+    let raf = 0;
+    const update = () => {
+      const copyWidth = measureCopyWidth();
+      if (copyWidth <= 0) return;
+
+      if (track.scrollLeft < copyWidth * 0.5) {
+        track.scrollLeft = track.scrollLeft + copyWidth;
+      } else if (track.scrollLeft > copyWidth * (LOOPS - 0.5)) {
+        track.scrollLeft = track.scrollLeft - copyWidth;
+      }
+
+      const target = track.scrollLeft + 24;
+      let best = 0;
+      let bestDist = Infinity;
+      Array.from(track.children).forEach((child, i) => {
+        const el = child as HTMLElement;
+        const d = Math.abs(el.offsetLeft - target);
+        if (d < bestDist) {
+          bestDist = d;
+          best = i;
+        }
+      });
+      setIndex(best);
+    };
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(update);
+    };
+    track.addEventListener("scroll", onScroll, { passive: true });
+    update();
+    return () => {
+      track.removeEventListener("scroll", onScroll);
+      cancelAnimationFrame(raf);
+    };
+  }, []);
+
+  const step = (direction: 1 | -1) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const next = index + direction;
+    const card = track.children[next] as HTMLElement | undefined;
     if (!card) return;
     track.scrollTo({
       left: card.offsetLeft - 24,
       behavior: "smooth",
     });
-    setIndex(clamped);
   };
 
   return (
@@ -95,7 +153,7 @@ export default function Blog() {
           <div className="flex items-center gap-3 self-start lg:self-end">
             <button
               type="button"
-              onClick={() => scrollTo(index - 1)}
+              onClick={() => step(-1)}
               aria-label="Previous post"
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#1a1a1a]/40 text-[#1a1a1a] transition hover:bg-[#1a1a1a] hover:text-[#efe7d9]"
             >
@@ -111,7 +169,7 @@ export default function Blog() {
             </button>
             <button
               type="button"
-              onClick={() => scrollTo(index + 1)}
+              onClick={() => step(1)}
               aria-label="Next post"
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#1a1a1a]/40 text-[#1a1a1a] transition hover:bg-[#1a1a1a] hover:text-[#efe7d9]"
             >
@@ -129,40 +187,41 @@ export default function Blog() {
         </div>
       </div>
 
-      <div
-        ref={trackRef}
-        className="no-scrollbar mx-auto mt-12 flex max-w-[1320px] snap-x snap-mandatory gap-6 overflow-x-auto px-6 pb-2 md:mt-14 md:px-10 lg:justify-center lg:px-14"
-        data-reveal="stagger"
-      >
-        {posts.map((p) => (
-          <article
-            key={p.title}
-            className="flex w-[min(420px,85vw)] shrink-0 snap-start flex-col gap-5 rounded-3xl bg-white/40 p-5 ring-1 ring-[#1a1a1a]/8"
-          >
-            <div className="flex flex-wrap items-center gap-5 text-sm text-[#1a1a1a]/75">
-              <span className="inline-flex items-center gap-2">
-                <CheckIcon />
-                {p.category}
-              </span>
-              <span className="inline-flex items-center gap-2">
-                <CheckIcon />
-                {p.date}
-              </span>
-            </div>
-            <h3 className="text-xl font-semibold leading-snug text-[#1a1a1a] md:text-2xl">
-              <Link href="/blog">{p.title}</Link>
-            </h3>
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#c9b89a]">
-              <Image
-                src={p.image}
-                alt={p.alt}
-                fill
-                sizes="(min-width: 1024px) 420px, 85vw"
-                className="object-cover"
-              />
-            </div>
-          </article>
-        ))}
+      <div className="mt-12 md:mt-14" data-reveal>
+        <div
+          ref={trackRef}
+          className="no-scrollbar mx-auto flex max-w-[1320px] snap-x snap-mandatory gap-6 overflow-x-auto px-6 pb-2 md:px-10 lg:px-14"
+        >
+          {loopPosts.map((p, i) => (
+            <article
+              key={`${p.title}-${i}`}
+              className="flex w-[min(420px,85vw)] shrink-0 snap-start flex-col gap-5 rounded-3xl bg-white/40 p-5 ring-1 ring-[#1a1a1a]/8"
+            >
+              <div className="flex flex-wrap items-center gap-5 text-sm text-[#1a1a1a]/75">
+                <span className="inline-flex items-center gap-2">
+                  <CheckIcon />
+                  {p.category}
+                </span>
+                <span className="inline-flex items-center gap-2">
+                  <CheckIcon />
+                  {p.date}
+                </span>
+              </div>
+              <h3 className="text-xl font-semibold leading-snug text-[#1a1a1a] md:text-2xl">
+                <Link href="/blog">{p.title}</Link>
+              </h3>
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#c9b89a]">
+                <Image
+                  src={p.image}
+                  alt={p.alt}
+                  fill
+                  sizes="(min-width: 1024px) 420px, 85vw"
+                  className="object-cover"
+                />
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );
