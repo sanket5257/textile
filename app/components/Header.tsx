@@ -6,23 +6,24 @@ import { useEffect, useState } from "react";
 import Button from "./Button";
 
 const fabricsDropdown = [
-  { label: "Cotton", href: "/fabric-types/cotton" },
-  { label: "Linen", href: "/fabric-types/linen" },
-  { label: "Silk", href: "/fabric-types/silk" },
-  { label: "Wool", href: "/fabric-types/wool" },
-  { label: "Denim", href: "/fabric-types/denim" },
-  { label: "Velvet", href: "/fabric-types/velvet" },
-  { label: "Jacquard", href: "/fabric-types/jacquard" },
-  { label: "Organic", href: "/fabric-types/organic" },
-  { label: "Technical", href: "/fabric-types/technical" },
-  { label: "Blends", href: "/fabric-types/blends" },
+  { label: "Cotton", href: "/#fabrics" },
+  { label: "Linen", href: "/#fabrics" },
+  { label: "Silk", href: "/#fabrics" },
+  { label: "Wool", href: "/#fabrics" },
+  { label: "Denim", href: "/#fabrics" },
+  { label: "Velvet", href: "/#fabrics" },
+  { label: "Jacquard", href: "/#fabrics" },
+  { label: "Organic", href: "/#fabrics" },
+  { label: "Technical", href: "/#fabrics" },
+  { label: "Blends", href: "/#fabrics" },
 ];
 
 const mobileLinks = [
   { label: "Home", href: "/" },
-  { label: "Fabrics", href: "/fabric-types" },
-  { label: "About", href: "#about" },
-  { label: "Journal", href: "/blog" },
+  { label: "Fabrics", href: "/#fabrics" },
+  { label: "About", href: "/#about" },
+  { label: "Infrastructure", href: "/infrastructure" },
+  { label: "Journal", href: "/#blog" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -92,7 +93,7 @@ export default function Header() {
                 <div className="grid w-[420px] grid-cols-2 gap-x-8 gap-y-2 rounded-2xl bg-white p-6 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.25)] ring-1 ring-black/5">
                   {fabricsDropdown.map((l) => (
                     <Link
-                      key={l.href}
+                      key={l.label}
                       href={l.href}
                       className="text-sm uppercase tracking-[0.08em] text-[#1a1a1a]/70 transition hover:text-[#1a1a1a]"
                     >
@@ -105,13 +106,19 @@ export default function Header() {
           </div>
 
           <Link
-            href="#about"
+            href="/#about"
             className="text-[13px] font-medium uppercase tracking-[0.12em] text-black transition hover:text-black/70"
           >
             About
           </Link>
           <Link
-            href="/blog"
+            href="/infrastructure"
+            className="text-[13px] font-medium uppercase tracking-[0.12em] text-black transition hover:text-black/70"
+          >
+            Infrastructure
+          </Link>
+          <Link
+            href="/#blog"
             className="text-[13px] font-medium uppercase tracking-[0.12em] text-black transition hover:text-black/70"
           >
             Journal

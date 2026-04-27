@@ -46,7 +46,7 @@ export default function Hero() {
           </h1>
 
           <div className="pt-2" data-reveal data-reveal-delay="0.3">
-            <Button href="/services" variant="light">
+            <Button href="/#fabrics" variant="light">
               Explore our fabrics
             </Button>
           </div>

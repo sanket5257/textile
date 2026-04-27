@@ -208,7 +208,7 @@ export default function Blog() {
                 </span>
               </div>
               <h3 className="text-xl font-semibold leading-snug text-[#1a1a1a] md:text-2xl">
-                <Link href="/blog">{p.title}</Link>
+                <Link href="/#blog">{p.title}</Link>
               </h3>
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#c9b89a]">
                 <Image

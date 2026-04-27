@@ -94,7 +94,7 @@ export default function Sustainability() {
             <p className="text-base leading-relaxed text-[#1a1a1a]/80 md:text-lg">
               Our purpose is to build a global fiber and materials production.
             </p>
-            <Button href="/about-us" variant="dark">
+            <Button href="/#fabrics" variant="dark">
               Discover textures
             </Button>
           </div>

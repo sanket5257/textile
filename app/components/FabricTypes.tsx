@@ -61,7 +61,7 @@ const categories = [
 
 export default function FabricTypes() {
   return (
-    <section className="relative isolate overflow-hidden py-20 md:py-28 lg:py-32">
+    <section id="fabrics" className="relative isolate overflow-hidden py-20 md:py-28 lg:py-32">
       <div className="absolute inset-0 -z-10">
         <Image
           src="/images/hero-bg.avif"

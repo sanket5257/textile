@@ -96,7 +96,7 @@ export default function About() {
             </dl>
 
             <div className="pt-2" data-reveal>
-              <Button href="/about-us" variant="dark">
+              <Button href="/#about" variant="dark">
                 Our story
               </Button>
             </div>

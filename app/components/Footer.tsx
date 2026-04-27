@@ -4,12 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 
 const exploreLinks = [
-  { label: "Home 01", href: "/" },
-  { label: "Home 02", href: "/home-2" },
-  { label: "About", href: "/about-us" },
-  { label: "Service", href: "/services" },
-  { label: "Portfolio", href: "/project" },
-  { label: "Blog", href: "/blog" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/#about" },
+  { label: "Service", href: "/#services" },
+  { label: "Infrastructure", href: "/infrastructure" },
+  { label: "Portfolio", href: "/#portfolio" },
+  { label: "Blog", href: "/#blog" },
   { label: "Contact", href: "/contact" },
 ];
 
