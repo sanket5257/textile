@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Header from "../components/Header";
-import Footer from "../components/Footer";
 import ContactForm from "../components/ContactForm";
 
 export const metadata: Metadata = {
@@ -40,7 +38,7 @@ const hours = [
 export default function ContactPage() {
   return (
     <>
-      <Header />
+
       <main className="flex flex-1 flex-col bg-[#efe7d9]">
         <section className="relative isolate min-h-[62svh] w-full overflow-hidden text-white md:min-h-[72svh]">
           <div className="absolute inset-0 -z-10">
@@ -211,7 +209,7 @@ export default function ContactPage() {
           </div>
         </section>
       </main>
-      <Footer />
+
     </>
   );
 }
